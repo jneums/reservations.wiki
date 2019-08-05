@@ -2,12 +2,9 @@ This is one of the most important sections of the design. Make sure to thoroughl
 
 The online reservation service will meet the following requirements:
 ### Functional Requirements:
-1. Client can create and save reservation to database
-2. Client will be notified if reservation fails because of double booking
-3. Client can get all booked reservations
-4. Client can get list of available openings
-5. Client can update their reservation 
-6. Client can delete their reservation
+1. Client can create, update, or delete a reservation.
+2. Reservations cannot be double booked.
+3. System returns clear and concise messages.
 
 ### Non-functional Requirements:
 1. Service should be highly available, as it is crucial to normal business operations.
