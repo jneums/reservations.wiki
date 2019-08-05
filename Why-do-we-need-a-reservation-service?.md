@@ -1,1 +1,2 @@
-TODO
+Businesses spend a lot of resources on making and updating reservations for their customers. This makes it a prime candidate for automation. As a prime candidate, it has obviously been implemented before numerous times. Actually, according to www.historyofinformation.com, the first online reservation system was created in 1964 by American Airlines and IBM.
+That alone tells us the value of creating a reliable online reservation service.
